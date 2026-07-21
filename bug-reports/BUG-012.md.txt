@@ -1,0 +1,25 @@
+Opis:
+Po wpisaniu w formularzu rejestracyjnym w polu "state" cyfry, aplikacja tworzy konto
+ 
+Wykryto przy przypadku testowym:
+TC-AUTH-025
+
+Priorytet:
+Wysoki
+
+Pre-conditions:
+- poprawne wpisanie wartości w polu " Name" oraz wpisanie odpowiedniego adresu email w polu adres email 
+
+Kroki do reprodukcji:
+ 1.W formularzu rejestracyjnym wpisz w "First Name" TD-018
+
+Rezultat oczekiwany:
+Odrzucenie danych, wypisanie odpowiedniego formatu w polu "state"
+
+Rzeczywisty rezultat:
+Stworzenie konta 
+
+Przeglądarka:
+Chrome
+
+

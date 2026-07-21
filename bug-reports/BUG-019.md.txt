@@ -1,0 +1,25 @@
+Opis:
+Stworzenie konta z pustym adresem email przy testowaniu API RES
+ 
+Wykryto przy przypadku testowym:
+TC-API-023
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wpisz w POSTMAN metodą POST "https://automationexercise.com/api/createAccount" 
+2. Przejdź do "body"
+3. Wybierz x-ww-form-urlencoded
+4. Wpisz poprawne dane do stworzenia konta w wartości dla email puste pole
+
+Rezultat oczekiwany:
+Konto nie zostanie stworzone, komunikat o walidacji adresu email
+
+Rzeczywisty rezultat:
+responseCode": 400, "message": "Email already exists!, brak informacji o walidacji
+
+Przeglądarka:
+Chrome
+
+

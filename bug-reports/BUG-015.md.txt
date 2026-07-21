@@ -1,0 +1,29 @@
+Opis:
+Aplikacja akceptuje wartość zero w polu "quantity" przy wprowadzaniu produktu do koszyka
+ 
+Wykryto przy przypadku testowym:
+TC-CARD-018
+
+Priorytet:
+Wysoki
+
+Pre-conditions:
+- Pusty koszyk
+
+Kroki do reprodukcji:
+ 1. Wejdź w listę produktów
+ 2. Wybierz jeden z produktów
+ 3. Przejdź do "View product"
+ 4. Wpisz wartość "0" w pole "quantity"
+ 5. Wybierz przycisk "Add to card"
+
+Rezultat oczekiwany:
+Aplikacja powinna odrzucić wartość "0" w polu "quantity"
+
+Rzeczywisty rezultat:
+Aplikacja przyjęła wartość "0" produkt został dodany do koszyka
+
+Przeglądarka:
+Chrome
+
+

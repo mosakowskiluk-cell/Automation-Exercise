@@ -170,15 +170,15 @@ Aplikacja powinna umożliwić subskrybcji Newslettera
 Priorytet:
 Średni
 
-#FR-022 x
+#FR-022 
 
 Opis:
-Zalogowany użytkownik powinien mieć dostęp do koszyka
+Zalogowany użytkownik powinien mieć dostęp do przeprowadzenia płatności
 
 Priorytet:
 Wysoki
 
-#FR-023 x
+#FR-023 
 
 Opis:
 Niezalogowany użytkownik powinien mieć opcje zalogowania się lub stworzenia konta przed przystąpieniem do procesu płatności i zachowaniem swojego koszyka
@@ -186,7 +186,7 @@ Niezalogowany użytkownik powinien mieć opcje zalogowania się lub stworzenia k
 Priorytet:
 Wysoki
 
-#FR-024 x
+#FR-024 
 
 Opis:
 Aplikacja powinna blokować proces płatności w momencie gdy koszyk jest pusty
@@ -194,7 +194,7 @@ Aplikacja powinna blokować proces płatności w momencie gdy koszyk jest pusty
 Priorytet:
 Wysoki
 
-#FR-025 x
+#FR-025 
 
 Opis:
 Na stronie "Checkout" aplikacja powinna wyświetlać adres przesyłki i adres do faktury taki jaki podaliśmy przy rejestracji użytkownika
@@ -202,7 +202,7 @@ Na stronie "Checkout" aplikacja powinna wyświetlać adres przesyłki i adres do
 Priorytet:
 Wysoki
 
-#FR-026 x
+#FR-026 
 
 Opis:
 Na stronie "Checkout" aplikacja powinna wyświetlić wszystkie produkty z odpowiednimi obrazkami, nazwami, cenami i ilościami zgodnymi z danymi w koszyku
@@ -210,7 +210,7 @@ Na stronie "Checkout" aplikacja powinna wyświetlić wszystkie produkty z odpowi
 Priorytet:
 Wysoki
 
-#FR-027 x
+#FR-027 
 
 Opis:
 Na stronie "Checkout" aplikacja powinna wyliczyć poprawnie należność do zapłaty
@@ -218,10 +218,154 @@ Na stronie "Checkout" aplikacja powinna wyliczyć poprawnie należność do zap�
 Priorytet:
 Wysoki
 
-#FR-028 x
+#FR-028 
 
 Opis:
 Na stronie "Checkout" aplikacja powinna umożliwić wystawienie komentarza do zamówienia
 
 Priorytet:
 Wysoki
+
+#FR-029
+
+Opis:
+API powinno pozwolić wyszukać wszystkie produkty na stronie
+
+Priorytet:
+Wysoki
+
+#FR-030
+
+Opis:
+Odpowiedź na zapytanie o wszystkie produkty powinna zawierać: ID, names, prices, brand i categories. Id powinno być unikalne dla każdego produktu.
+
+Priorytet:
+Wysoki
+
+#FR-031
+
+Opis:
+API powinno odrzucać niewspierane metody HTTP
+
+Priorytet:
+Wysoki
+
+#FR-032
+
+Opis:
+API powinno wyświetlać odpowiedź szybciej niż 2000ms
+
+Priorytet:
+Wysoki
+
+#FR-033
+
+Opis:
+API powinno wyświetlić zapytanie o Brands w odpowiedniej struktórze: ID, brand. ID jest unikatowe dla każdego brands
+
+Priorytet:
+Wysoki
+
+#FR-034
+
+Opis:
+API powinno umożliwić wyszukanie listy produktów frazą która pasuje do tych produktów. Fraza ta nie powinna być podatna na wielkości liter
+
+Priorytet:
+Wysoki
+
+#FR-035
+
+Opis:
+API powinno umożliwić wyszukanie konkretnego produktu metodą POST. Szukana fraza nie powinna być podatna na wielkość liter
+
+Priorytet:
+Wysoki
+
+#FR-036
+
+Opis:
+API powinno nie wiświetlić żadnych produktów jeśli fraza nie pasuje do żadnego z produktów. Odpwiedź powinna nie wykazywać żadnych błędów
+
+Priorytet:
+Wysoki
+
+#FR-037
+
+Opis:
+API powinno wyszukać wszystkie produkty gdy wprowadzimy parametr " " w wyszukiwarkę produktów
+
+Priorytet:
+Wysoki
+
+#FR-038
+
+Opis:
+API powinno wyszukać wszystkie produkty gdy wprowadzimy parametr "" w wyszukiwarkę produktów
+
+Priorytet:
+Wysoki
+
+#FR-039
+API powinno umożlwić zweryfikowanie konta po podaniu odpowiednych danych: email i password
+
+Priorytet:
+Wysoki
+
+#FR-040 
+API powinno odrzucić weryfikacje konta po podaniu złych danych email albo password
+
+Priorytet:
+Wysoki
+
+#FR-041 
+API powinno umożliwić stworzenie konta poprawnymi danymi
+
+Priorytet:
+Wysoki
+
+#FR-042
+API powinno uniemożliwić stworzenie konta niepoprawnymi danymi (istniejący email, niepoprawny email, niepoprawne haslo, nieokreślony parametr który jest wymagany przy tworzeniu konta)
+
+Priorytet:
+Wysoki
+
+#FR-043
+API powinno umożliwić sprawdzenie danych danego użytkownika, lecz bez podania parametru password
+
+Priorytet:
+Wysoki
+
+#FR-044
+API powinno odrzucić zapytanie o użytkownika w momencie gdy poda się niewłaściwy adres email
+
+Priorytet:
+Wysoki
+
+#FR-045
+API powinno aktualizować dane użytkownika po wpisaniu poprawnego email i hasła
+
+Priorytet:
+Wysoki
+
+#FR-046
+API powinno nie przeprowadzać akutalizacji danych jeśli podało się błędne dane logowania
+
+Priorytet:
+Wysoki
+
+#FR-047
+API powinno usunąć konto jeśli podało się poprawne dane logowania
+
+Priorytet:
+Wysoki
+
+#FR-048
+API powinno nie usunąć konto jeśli podało się niepoprawne dane logowania
+
+Priorytet:
+Wysoki
+
+
+
+

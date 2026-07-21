@@ -1,0 +1,26 @@
+Opis:
+Stworzenie konta z pustym polem które jest wymagane np. "First name"
+ 
+Wykryto przy przypadku testowym:
+TC-API-024
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wpisz w POSTMAN metodą POST "https://automationexercise.com/api/createAccount"
+2. Przejdź do "body"
+3. Wybierz x-ww-form-urlencoded
+4. Wpisz poprawne dane do stworzenia konta w wartości dla "First name" nie wpisuj wartości
+
+Rezultat oczekiwany:
+Konto nie zostanie stworzone, komunikat o walidacji pola "First name
+
+Rzeczywisty rezultat:
+
+responseCode": 201, "message": "User created! konto zostało stworzone bez wartości wymaganej
+
+Przeglądarka:
+Chrome
+
+

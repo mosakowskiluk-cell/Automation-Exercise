@@ -1,0 +1,25 @@
+Opis:
+Po wpisaniu w formularzu rejestracyjnym w polu "First name" białego znaku, aplikacja tworzy konto
+ 
+Wykryto przy przypadku testowym:
+TC-AUTH-022
+
+Priorytet:
+Wysoki
+
+Pre-conditions:
+- poprawne wpisanie wartości w polu " Name" oraz wpisanie odpowiedniego adresu email w polu adres email 
+
+Kroki do reprodukcji:
+ 1.W formularzu rejestracyjnym wpisz w "First Name" TD-010
+
+Rezultat oczekiwany:
+Odrzucenie danych, wypisanie odpowiedniego formatu w polu "First name"
+
+Rzeczywisty rezultat:
+Stworzenie konta 
+
+Przeglądarka:
+Chrome
+
+

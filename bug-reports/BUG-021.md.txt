@@ -1,0 +1,26 @@
+Opis:
+Stworzenie konta z niepoprawnym formatem adresu email
+ 
+Wykryto przy przypadku testowym:
+TC-API-025
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wpisz w POSTMAN metodą POST "https://automationexercise.com/api/createAccount" 
+2. Przejdź do "body", 
+3. Wybierz x-ww-form-urlencoded, 
+4. Wpisz poprawne dane do stworzenia konta w wartości dla "email" wpisz email w niepoprawnym formacie np.TD-004
+
+Rezultat oczekiwany:
+Konto nie zostanie stworzone, komunikat o walidacji pola "adres email"
+
+Rzeczywisty rezultat:
+
+responseCode": 201, "message": "User created! konto zostało stworzone 
+
+Przeglądarka:
+Chrome
+
+

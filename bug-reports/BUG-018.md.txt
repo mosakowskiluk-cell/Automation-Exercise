@@ -1,0 +1,26 @@
+Opis:
+Zły komunikat po wpisaniu pustego emaila przy testowaniu API RES
+ 
+Wykryto przy przypadku testowym:
+TC-API-019
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wpisz w POSTMAN metodą POST "https://automationexercise.com/api/verifyLogin"
+2. Przejdź do "body"
+3. Wybierz x-ww-form-urlencoded
+4. Wpisz w "Key" "email" oraz "password" a w "Value" odpowiadające im wartości (email pusty)
+
+Rezultat oczekiwany:
+responseCode: 400
+message: Bad request, email or password parameter is missing in POST request.
+
+Rzeczywisty rezultat:
+responseCode": 404, "message": "User not found!"
+
+Przeglądarka:
+Chrome
+
+

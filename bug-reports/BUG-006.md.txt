@@ -1,0 +1,25 @@
+Opis:
+Po wpisaniu niepoprawnego formatu hasła (1-znakowego hasła), aplikacja akceptuje hasło i tworzy konto
+ 
+Wykryto przy przypadku testowym:
+TC-AUTH-014
+
+Priorytet:
+Wysoki
+
+Pre-conditions:
+poprawne wpisanie wartości w polu "Name" oraz wpisanie odpowiedniego adresu email w polu adres email 
+
+Kroki do reprodukcji:
+1. W formularzu rejestracyjnym wpisz w pole "password" TD-011
+
+Rezultat oczekiwany:
+Odrzucenie danych, wypisanie odpowiedniego formatu w polu "password"
+
+Rzeczywisty rezultat:
+Utworzenie konta
+
+Przeglądarka:
+Chrome
+
+

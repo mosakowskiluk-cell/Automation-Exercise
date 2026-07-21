@@ -1,0 +1,24 @@
+Opis:
+
+Po wprowadzeniu niepoprawnej wartości "Name" (białego znaku), aplikacja przechodzi do formularza tworzenia konta
+
+Wykryto przy przypadku testowym:
+TC-AUTH-007
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wybierz z paska nawigacyjnego "Singup/Login", 
+2. Podaj dane  do pola Name TD-010, do pola email TD-001
+
+Rezultat oczekiwany:
+Odrzucenie danych, komunikat o wpisanie w polu "Name" wartości
+
+Rzeczywisty rezultat:
+Przejście do formularza tworzenia konta, brak błędu
+
+Przeglądarka:
+Chrome
+
+

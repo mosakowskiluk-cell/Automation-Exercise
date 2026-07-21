@@ -1,0 +1,23 @@
+Opis:
+Po wpisaniu niepoprawnego "name" (bardzo długi ciąg znaków), aplikacja pozwala przejść do formularza tworzenia konta.
+
+Wykryto przy przypadku testowym:
+TC-AUTH-008
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wybierz z paska nawigacyjnego "Singup/Login", 
+2. Podaj dane  do pola Name TD-007, do pola email TD-001
+
+Rezultat oczekiwany:
+Odrzucenie danych, komunikat o zbyt długim ciągu znaków w polu "Name" (max. 256)
+
+Rzeczywisty rezultat:
+Przejście do formularza tworzenia konta, brak błędu
+
+Przeglądarka:
+Chrome
+
+

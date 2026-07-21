@@ -1,0 +1,23 @@
+Opis:
+Po wpisaniu niepoprawnego adresu email (zły format), aplikacja pozwala przejść do formularza tworzenia konta
+ 
+Wykryto przy przypadku testowym:
+TC-AUTH-010
+
+Priorytet:
+Wysoki
+
+Kroki do reprodukcji:
+1. Wybierz z paska nawigacyjnego "Singup/Login", 
+2. Podaj dane  do pola Name TD-009, do pola email TD-008
+
+Rezultat oczekiwany:
+Odrzucenie danych, wypisanie odpowiedniego formatu adresu email
+
+Rzeczywisty rezultat:
+Przejście do formularza tworzenia konta, brak błędu
+
+Przeglądarka:
+Chrome
+
+
