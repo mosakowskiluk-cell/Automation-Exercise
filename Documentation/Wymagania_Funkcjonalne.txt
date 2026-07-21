@@ -1,0 +1,227 @@
+Wymagania funkcjonalne
+
+# FR-001
+
+Opis:
+Aplikacja powinna pozwolić utworzyć nowe unikatowe konto. Parametrem unikatowym powinien być adres email o konkretnych wymaganiach.
+
+Priorytet:
+Wysoki 
+
+#FR-002
+
+Opis:
+Aplikacja powinna pozwolić zalogować się zarejestrowanemu użytkownikowi, który poda właściwy email i hasło
+
+Priorytet:
+Wysoki
+
+#FR-003
+
+Opis:
+Aplikacja powinna wyświetlić komunikat z błędnym logowaniem w momencie wpisania niepoprawnych danych logowania
+
+Priorytet:
+Wysoki
+
+#FR-004
+
+Opis:
+Aplikacja powinna umożliwić wyszukiwanie produktu po nazwie
+
+Priorytet:
+Wysoki
+
+
+#FR-005
+
+Opis:
+Aplikacja powinna umożliwić sprawdzenie szczegółów o produkcie wyszukanego produktu po nazwie
+
+Priorytet:
+Wysoki
+
+#FR-006
+
+Opis:
+Aplikacja powinna umożliwić dodanie do koszyka produktu wyszukanego po nazwie 
+
+Priorytet:
+Wysoki
+
+#FR-007
+
+Opis:
+Aplikacja powinna obsłużyć frazę która nie pasuje do żadnego z produktów 
+
+Priorytet:
+Wysoki
+
+
+#FR-008
+
+Opis:
+Aplikacja powinna umożliwić dodanie produktu do koszyka x
+
+Priorytet:
+Wysoki
+
+#FR-009
+
+Opis:
+Aplikacja powinna umożliwić wprowadzenie tylko dostępnej na magazynie ilość zamówionego produktu 
+
+Priorytet:
+Wysoki
+
+#FR-010
+
+Opis:
+Aplikacja powinna umożliwić usunięcie produktu z koszyka 
+
+Priorytet:
+Wysoki
+
+#FR-011
+
+Opis:
+Aplikacja powinna umożliwić dokończenie procesu składania zamówienia 
+
+Priorytet:
+Wysoki
+
+#FR-012
+
+Opis:
+Aplikacja powinna poprawnie obsłużyć pusty koszyk 
+
+Priorytet:
+Średni
+
+#FR-013
+
+Opis:
+Aplikacja powinna utrzymywać produkty w koszyku podczas przeglądania aplikacji przez użytkownika 
+
+Priorytet:
+Średni
+
+#FR-014
+
+Opis:
+Aplikacja powinna umożliwić dalsze kupowanie po wprowadzeniu jednego z przedmiotów do koszyka 
+
+Priorytet:
+Średni
+
+#FR-015
+
+Opis:
+Aplikacja powinna zapamiętać dane wprowadzone w czasie rejestracji i uzupełnić domyślnie tymi danymi formularz dostawy zamówienia
+
+Priorytet:
+Średni
+
+#FR-016
+
+Opis:
+Aplikacja powinna umożliwić wyszukiwanie produktu po przez filtr "Kategorie"
+
+Priorytet:
+Wysoki
+
+#FR-017
+
+Opis:
+Aplikacja powinna umożliwić wyszukiwanie produktu po przez filtr "Brands"
+
+Priorytet:
+Wysoki
+
+#FR-018
+
+Opis:
+Aplikacja powinna umożliwić sprawdzenie detalów o produkcie
+
+Priorytet:
+Wysoki
+
+#FR-019
+
+Opis:
+Aplikacja powinna umożliwić dodanie opinii o produkcie
+
+Priorytet:
+Średni
+
+#FR-020
+
+Opis:
+Aplikacja powinna umożliwić wysłanie wiadomości do autora sklepu
+
+Priorytet:
+Średni
+
+#FR-021
+
+Opis:
+Aplikacja powinna umożliwić subskrybcji Newslettera
+
+Priorytet:
+Średni
+
+#FR-022 x
+
+Opis:
+Zalogowany użytkownik powinien mieć dostęp do koszyka
+
+Priorytet:
+Wysoki
+
+#FR-023 x
+
+Opis:
+Niezalogowany użytkownik powinien mieć opcje zalogowania się lub stworzenia konta przed przystąpieniem do procesu płatności i zachowaniem swojego koszyka
+
+Priorytet:
+Wysoki
+
+#FR-024 x
+
+Opis:
+Aplikacja powinna blokować proces płatności w momencie gdy koszyk jest pusty
+
+Priorytet:
+Wysoki
+
+#FR-025 x
+
+Opis:
+Na stronie "Checkout" aplikacja powinna wyświetlać adres przesyłki i adres do faktury taki jaki podaliśmy przy rejestracji użytkownika
+
+Priorytet:
+Wysoki
+
+#FR-026 x
+
+Opis:
+Na stronie "Checkout" aplikacja powinna wyświetlić wszystkie produkty z odpowiednimi obrazkami, nazwami, cenami i ilościami zgodnymi z danymi w koszyku
+
+Priorytet:
+Wysoki
+
+#FR-027 x
+
+Opis:
+Na stronie "Checkout" aplikacja powinna wyliczyć poprawnie należność do zapłaty
+
+Priorytet:
+Wysoki
+
+#FR-028 x
+
+Opis:
+Na stronie "Checkout" aplikacja powinna umożliwić wystawienie komentarza do zamówienia
+
+Priorytet:
+Wysoki

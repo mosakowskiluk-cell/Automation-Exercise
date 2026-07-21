@@ -1,0 +1,11 @@
+Założenia:
+A-001 Name - Tylko Liczby i litery 1-256 
+A-002 Email - Unikatowy, poprawny format (musi mieć @)
+A-003 Password - 8-12 znaków przynajmniej jeden znak specjalny i jedna liczba
+A-004 First Name - Tylko litery zakres 1-256 
+A-005 Last Name- Tylko litery zakres 1-256 
+A-006 Adress zakres 1-256
+A-007 State Tylko litery zakres 1-256
+A-008 City Tylko litery zakres 1-256
+A-009 ZipCode zakres 1-256
+A-010 Mobile Number Tylko cyfry max 15 cyfr
