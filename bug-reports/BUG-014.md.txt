@@ -1,8 +1,8 @@
 Opis:
-Po wpisaniu w formularzu rejestracyjnym w polu "First name" białego znaku, aplikacja tworzy konto
+Zaznaczenie checkbox'a "Sing up for our newsletter!" nie powoduje subskrybcji
  
 Wykryto przy przypadku testowym:
-TC-AUTH-022
+TC-AUTH-038
 
 Priorytet:
 Wysoki
@@ -11,13 +11,15 @@ Pre-conditions:
 - poprawne wpisanie wartości w polu " Name" oraz wpisanie odpowiedniego adresu email w polu adres email 
 
 Kroki do reprodukcji:
- 1.W formularzu rejestracyjnym wpisz w "First Name" TD-010
+ 1.Wypełnij formularz rejestracji według założeń co do poprawności danych
+ 2.Zaznacz w formularzu checkbox "Sinq up for our newsletter"
+ 3.Wejdź ponownie na stronę i wpisz w pole "Subscription" email nowo utworzonego konta
 
 Rezultat oczekiwany:
-Odrzucenie danych, wypisanie odpowiedniego formatu w polu "First name"
+Aplikacja zapisze nowoutworzonego użytkownika jako subskrybenta Newslettera i uniemożliwi dodanie tego samego adresu email w polu "Subscription"
 
 Rzeczywisty rezultat:
-Stworzenie konta 
+Aplikacja nie zapisała użytkownika jako subskrybenta, możliwe jest wpisanie ponowie w polu Subscription adresu email z rejestracji
 
 Przeglądarka:
 Chrome

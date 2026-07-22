@@ -1,5 +1,5 @@
 Opis:
-Stworzenie konta z pustym polem które jest wymagane np. "First name"
+Stworzenie konta z pustym polem które jest wymagane np. "First name" przy testowaniu API RES
  
 Wykryto przy przypadku testowym:
 TC-API-024
@@ -14,7 +14,7 @@ Kroki do reprodukcji:
 4. Wpisz poprawne dane do stworzenia konta w wartości dla "First name" nie wpisuj wartości
 
 Rezultat oczekiwany:
-Konto nie zostanie stworzone, komunikat o walidacji pola "First name
+Konto nie zostanie stworzone, komunikat o walidacji pola "First name"
 
 Rzeczywisty rezultat:
 

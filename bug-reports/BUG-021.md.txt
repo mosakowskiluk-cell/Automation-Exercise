@@ -1,5 +1,5 @@
 Opis:
-Stworzenie konta z niepoprawnym formatem adresu email
+Stworzenie konta z niepoprawnym formatem adresu email przy testowaniu API RES
  
 Wykryto przy przypadku testowym:
 TC-API-025

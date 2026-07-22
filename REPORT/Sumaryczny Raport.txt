@@ -1,0 +1,8 @@
+Przeprowadzono testów:129
+
+Liczba zdanych testów: 101
+
+Liczba testów niezaliczonych:28
+
+Rekomendacje:
+Wszystkie przypadki testowe które były niezaliczone a miały priorytet wysoki powinny zostać zaliczone. Potrzebne jest usunięcie defektów. Po usunięciu defektów należy przeprowadzić jeszcze raz przypadki testowe oraz testy regresji. 
