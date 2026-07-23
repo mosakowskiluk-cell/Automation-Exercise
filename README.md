@@ -47,7 +47,7 @@ Weryfikacja, czy aplikacja Automation Exercise działa poprawnie z perspektywy u
 
 &#x20;
 
-##### 4. Wykorzystane techniki do testowania aplikacji
+##### 4\. Wykorzystane techniki do testowania aplikacji
 
 ##### 
 
@@ -79,7 +79,7 @@ b) oparte na doświadczeniu
 
 
 
-##### 5. Struktura repozytorium
+##### 5\. Struktura repozytorium
 
 
 
@@ -154,6 +154,49 @@ Automation-Exercise/
 
 
 
+
+
+##### 7\. Uruchamianie testów API za pomocą Newmana
+
+
+
+Testy API mogą zostać uruchomione z poziomu terminala przy użyciu narzędzia Newman.
+
+
+
+Wymagania:
+
+* Node.js,
+* npm.
+
+
+
+Po sklonowaniu repozytorium należy przejść do jego głównego katalogu i wykonać:
+
+
+
+1. npm install
+
+2\. npm run test:api   
+
+3\. npm run test:api:report
+
+
+
+Raport zostanie zapisany w lokalizacji:
+
+
+
+API-testing/newman-reports/Newman\_Report.html
+
+
+
+Newman uruchamia wyeksportowaną kolekcję Postmana, wykonuje request'y które zostały zapisane w Postmanie oraz przygotowuje raport widoczny w folderze "API-testing/newman-reports"
+
+
+
+
+
 ##### 7\. Autor
 
 Łukasz Mosakowski
@@ -161,6 +204,4 @@ Automation-Exercise/
 
 
 Projekt został przygotowany jako część portfolio na stanowisko Junior Manual QA Tester
-
-
 
