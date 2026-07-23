@@ -52,7 +52,7 @@ Wysoki
 #FR-007
 
 Opis:
-Aplikacja powinna obsłużyć frazę która nie pasuje do żadnego z produktów 
+Wyszukiwarka powinna obsłużyć frazę która nie pasuje do żadnego z produktów 
 
 Priorytet:
 Wysoki
@@ -61,7 +61,7 @@ Wysoki
 #FR-008
 
 Opis:
-Aplikacja powinna umożliwić dodanie produktu do koszyka x
+Aplikacja powinna umożliwić dodanie produktu do koszyka 
 
 Priorytet:
 Wysoki
@@ -157,7 +157,7 @@ Priorytet:
 #FR-020
 
 Opis:
-Aplikacja powinna umożliwić wysłanie wiadomości do autora sklepu
+Aplikacja powinna umożliwić wysłanie wiadomości do autora sklepu przy składaniu zamówienia
 
 Priorytet:
 Średni
@@ -365,6 +365,14 @@ API powinno nie usunąć konto jeśli podało się niepoprawne dane logowania
 
 Priorytet:
 Wysoki
+
+#FR-049
+Aplikacja powinna nie pozwolić utworzyć nowego konta po wpisaniu danych niezgodnym z założonym formatem
+
+Priorytet:
+Wysoki
+
+
 
 
 

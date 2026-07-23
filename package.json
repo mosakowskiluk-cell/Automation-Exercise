@@ -1,0 +1,27 @@
+{
+  "name": "automation-exercise",
+  "version": "1.0.0",
+  "description": "1. ##### Opis projektu:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:api": "newman run \"API-testing/Automation_Exercise.postman_collection.json\"",
+    "test:api:report": "newman run \"API-testing/Automation_Exercise.postman_collection.json\" -r cli,htmlextra --reporter-htmlextra-export \"API-testing/newman-reports/Newman_Report.html\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mosakowskiluk-cell/Automation-Exercise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mosakowskiluk-cell/Automation-Exercise/issues"
+  },
+  "homepage": "https://github.com/mosakowskiluk-cell/Automation-Exercise#readme",
+  "devDependencies": {
+    "newman": "^6.2.2",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}

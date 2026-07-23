@@ -1,4 +1,4 @@
-1\. Cel projektu 
+1\. Cel projektu
 
 
 
@@ -25,7 +25,7 @@ W projekcie będziemy sprawdzać:
 * proces zapłaty
 * Formularz kontaktowy
 * Subskrypcja Newsletter
-* Pasek nawigacji 
+* Pasek nawigacji
 * REST API
 
 
@@ -50,12 +50,12 @@ W projekcie NIE będziemy przeprowadzać:
 
 
 
-4\. Rodzaje testów 
+4\. Rodzaje testów
 
 * Smoke Test
 * funkcjonalne
-* eksploracyjne 
-* REST API 
+* eksploracyjne
+* REST API
 * regresja w momencie gdy poprawiony zostanie defekt
 
 
@@ -122,7 +122,6 @@ W projekcie NIE będziemy przeprowadzać:
 
 * Postman
 * GitHub
-* Jira
 * Chrome DevTools
 
 
@@ -136,13 +135,5 @@ W projekcie NIE będziemy przeprowadzać:
 3. Przypadki testowe
 4. Przeprowadzenie testów
 5. Raport o defektach
-6. Re-testing
-7. Testy regresyjne
-8. Raport podsumowujący 
-
-
-
-
-
-
+6. Raport podsumowujący
 

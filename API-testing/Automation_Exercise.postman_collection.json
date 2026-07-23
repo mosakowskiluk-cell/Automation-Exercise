@@ -1,0 +1,1883 @@
+{
+  "info": {
+    "_postman_id": "32fc9b88-f8ea-49b1-9ee7-154b15c1bc03",
+    "name": "Automation_Exercise",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53938793",
+    "_collection_link": "https://go.postman.co/collection/53938793-32fc9b88-f8ea-49b1-9ee7-154b15c1bc03?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Zapytanie o products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/productsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "niepoprawne zapytanie o products",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/productsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Zapytanie o Brands",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/brandsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "niepoprawne zapytanie o Brands",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/brandsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów top",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "top",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów blue top",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "blue top",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów tOp",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "tOp",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów TOP",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "TOP",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów koszulka",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "koszulka",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów bialy znak",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": " ",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów pusty argument",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wyszukiwarka produktów znaki specjanle",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "search_product",
+              "value": "$",
+              "type": "text",
+              "uuid": "e7e11273-4d64-46bf-b5e0-b5a53af53d83"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "weryfikacja kont istniejace konto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl",
+              "type": "text",
+              "uuid": "718d5fa9-6cf9-4b06-a97f-cdacc3cee654"
+            },
+            {
+              "key": "password",
+              "value": "Test123!",
+              "type": "text",
+              "uuid": "250dc760-9a8f-46fd-a23c-a75366985efc"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "weryfikacja kont istniejace konto zly password",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl ",
+              "type": "text",
+              "uuid": "718d5fa9-6cf9-4b06-a97f-cdacc3cee654"
+            },
+            {
+              "key": "password",
+              "value": "asd",
+              "type": "text",
+              "uuid": "250dc760-9a8f-46fd-a23c-a75366985efc"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "weryfikacja kont nieistniejace konto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "xeq1234@o2.pl",
+              "type": "text",
+              "uuid": "718d5fa9-6cf9-4b06-a97f-cdacc3cee654"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "250dc760-9a8f-46fd-a23c-a75366985efc"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "weryfikacja kont bez email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "",
+              "type": "text",
+              "uuid": "718d5fa9-6cf9-4b06-a97f-cdacc3cee654"
+            },
+            {
+              "key": "password",
+              "value": "Test123!",
+              "type": "text",
+              "uuid": "250dc760-9a8f-46fd-a23c-a75366985efc"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "weryfikacja kont email ze znakiem bialym",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": " xeq111@o2.pl ",
+              "type": "text",
+              "uuid": "718d5fa9-6cf9-4b06-a97f-cdacc3cee654"
+            },
+            {
+              "key": "password",
+              "value": "Test123!",
+              "type": "text",
+              "uuid": "250dc760-9a8f-46fd-a23c-a75366985efc"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta poprawne dane",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "Test123!",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "Lucyna",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "Kowal",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "Kowal company",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "Jeziorowa 1",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "13",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "Indie",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "07-321",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "Kulumu",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "Kulumu",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "433344333",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta istniejacy adres email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "xeq1111@o2.pl",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "Test123!",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "a",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "a",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "a",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "a",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "a",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "a",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "a",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "a",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "a",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "a",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta pusty adres email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "a",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "a",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "a",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "a",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "a",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "a",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "a",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "a",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "a",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "a",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta bez pola wymaganego",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "xeq00000@o2.pl",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "a",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "a",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "a",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "a",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "a",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "a",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "a",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "a",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "a",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta niepoprawny format email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "xeq1",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "a",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "a",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "a",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "a",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "a",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "a",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "a",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "a",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "a",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "a",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta dodatkowy parametr",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "xeq0@o2.pl",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "a",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "a",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "a",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "a",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "a",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "a",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "a",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "a",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "a",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "a",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tworzenie konta zmiana metody",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Luc",
+              "type": "text",
+              "uuid": "0519fd69-2568-4f03-b04f-041444823f97"
+            },
+            {
+              "key": "email",
+              "value": "xeq0@o2.pl",
+              "type": "text",
+              "uuid": "fcd51864-f919-47bd-a87b-f935310f5621"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "309c07df-7a7a-4190-ae2c-8b81ff579a02"
+            },
+            {
+              "key": "title",
+              "value": "Mr",
+              "type": "text",
+              "uuid": "dcaa123c-62a5-4228-804d-095c5f0d0c0a"
+            },
+            {
+              "key": "birth_date",
+              "value": "26",
+              "type": "text",
+              "uuid": "101b22d7-557d-4ec2-8ae4-c1e5727d6261"
+            },
+            {
+              "key": "birth_month",
+              "value": "11",
+              "type": "text",
+              "uuid": "bf2f2bf0-1c9b-4cb4-8b1d-e7fda016f38b"
+            },
+            {
+              "key": "birth_year",
+              "value": "2000",
+              "type": "text",
+              "uuid": "39a7fd6f-953c-430a-9b24-70d92ba4627c"
+            },
+            {
+              "key": "firstname",
+              "value": "a",
+              "type": "text",
+              "uuid": "12bf81c9-b5b4-477c-968b-142333c57f10"
+            },
+            {
+              "key": "lastname",
+              "value": "a",
+              "type": "text",
+              "uuid": "f66295e8-cd4d-4043-99ba-59bb18c3a9f0"
+            },
+            {
+              "key": "company",
+              "value": "a",
+              "type": "text",
+              "uuid": "e3a091ee-a281-4276-ab20-dae13d78e0c6"
+            },
+            {
+              "key": "address1",
+              "value": "a",
+              "type": "text",
+              "uuid": "f53ff0ca-33bd-484d-b432-f2dd2883bb2b"
+            },
+            {
+              "key": "address2",
+              "value": "a",
+              "type": "text",
+              "uuid": "77de84bd-4251-4db4-893f-7c80fa3d6a00"
+            },
+            {
+              "key": "country",
+              "value": "a",
+              "type": "text",
+              "uuid": "597c0e2d-7310-4b72-a7c0-a5f6f6ffb1b1"
+            },
+            {
+              "key": "zipcode",
+              "value": "a",
+              "type": "text",
+              "uuid": "bb19d331-cb2f-4cdb-b6a4-34f0c44e3b70"
+            },
+            {
+              "key": "state",
+              "value": "a",
+              "type": "text",
+              "uuid": "0ccc2396-558a-47e0-9c8a-5e4a81912367"
+            },
+            {
+              "key": "city",
+              "value": "a",
+              "type": "text",
+              "uuid": "760bca1e-e226-412f-83a1-d7fd8ffcf159"
+            },
+            {
+              "key": "mobile_number",
+              "value": "a",
+              "type": "text",
+              "uuid": "2185d57f-a7f8-41b6-8149-ebfc91e8ac91"
+            },
+            {
+              "key": "role",
+              "value": "admin",
+              "type": "text",
+              "uuid": "0ab32e9a-d4ab-471a-b366-86ff7e153849",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "pobranie danych o użytkownikach",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/getUserDetailByEmail?email=xeq111@o2.pl",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "pobranie danych brak wartości w miejscu email",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/getUserDetailByEmail?email=",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "pobranie danych o użytkowniku który nie istnieje",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/getUserDetailByEmail?email=xeq1",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "xeq1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update danych",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "firstname",
+              "value": "Jan1",
+              "type": "text",
+              "uuid": "28d99989-ad6d-4a77-8fac-face88cd57ea"
+            },
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl",
+              "type": "text",
+              "uuid": "a32834c7-7366-4d90-900c-d8e9e33717d7"
+            },
+            {
+              "key": "password",
+              "value": "Test123!",
+              "type": "text",
+              "uuid": "045f2e69-72a3-47c6-8ff5-49d55fafe915"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/updateAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update danych email nieistnieje",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "firstname",
+              "value": "Jan1",
+              "type": "text",
+              "uuid": "28d99989-ad6d-4a77-8fac-face88cd57ea"
+            },
+            {
+              "key": "email",
+              "value": "xeq03231234is@o2.pl",
+              "type": "text",
+              "uuid": "a32834c7-7366-4d90-900c-d8e9e33717d7"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "045f2e69-72a3-47c6-8ff5-49d55fafe915"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/updateAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update danych błędne haslo",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "firstname",
+              "value": "Jan1",
+              "type": "text",
+              "uuid": "28d99989-ad6d-4a77-8fac-face88cd57ea"
+            },
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl",
+              "type": "text",
+              "uuid": "a32834c7-7366-4d90-900c-d8e9e33717d7"
+            },
+            {
+              "key": "password",
+              "value": "asd",
+              "type": "text",
+              "uuid": "045f2e69-72a3-47c6-8ff5-49d55fafe915"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/updateAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update danych puste pole email",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "firstname",
+              "value": "Jan1",
+              "type": "text",
+              "uuid": "28d99989-ad6d-4a77-8fac-face88cd57ea"
+            },
+            {
+              "key": "email",
+              "value": "",
+              "type": "text",
+              "uuid": "a32834c7-7366-4d90-900c-d8e9e33717d7"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "045f2e69-72a3-47c6-8ff5-49d55fafe915"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/updateAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuwanie konta",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "xeq123@o2.pl",
+              "type": "text",
+              "uuid": "fe0c760b-bb91-4fc8-b9fa-d0d01cd72313"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "c971eaee-05d6-4954-ae46-d6ec44e80ebe"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/deleteAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deleteAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuwanie nieistniejacego konta",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "xeq1",
+              "type": "text",
+              "uuid": "fe0c760b-bb91-4fc8-b9fa-d0d01cd72313"
+            },
+            {
+              "key": "password",
+              "value": "a",
+              "type": "text",
+              "uuid": "c971eaee-05d6-4954-ae46-d6ec44e80ebe"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/deleteAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deleteAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuwanie konta niepoprawne haslo",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "xeq111@o2.pl",
+              "type": "text",
+              "uuid": "fe0c760b-bb91-4fc8-b9fa-d0d01cd72313"
+            },
+            {
+              "key": "password",
+              "value": "asd",
+              "type": "text",
+              "uuid": "c971eaee-05d6-4954-ae46-d6ec44e80ebe"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/deleteAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deleteAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "usuwanie konta bez email i hasla",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "",
+              "type": "text",
+              "uuid": "fe0c760b-bb91-4fc8-b9fa-d0d01cd72313"
+            },
+            {
+              "key": "password",
+              "value": "",
+              "type": "text",
+              "uuid": "c971eaee-05d6-4954-ae46-d6ec44e80ebe"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/deleteAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deleteAccount"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
